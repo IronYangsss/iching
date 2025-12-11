@@ -1,0 +1,20 @@
+{
+  "short_name": "I Ching",
+  "name": "I Ching Instant Oracle",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10043/10043245.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10043/10043245.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f6f6f5",
+  "background_color": "#f6f6f5"
+}
